@@ -1,0 +1,6 @@
+# Ignore compiled files
+tmp/
+
+*old
+*.db
+*.DS_Store
